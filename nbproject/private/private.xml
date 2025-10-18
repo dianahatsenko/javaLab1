@@ -3,18 +3,19 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Model/Instructor.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Model/Course.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Model/Student.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Model/Module.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Model/Assignment.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/AssignmentUtils.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/CourseUtils.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/InstructorUtils.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/ModuleUtils.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/StudentUtils.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/Main.java</file>
-            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/util/ValidationHelper.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/Instructor.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/Course.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/Student.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/myModule.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/Assignment.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/AssignmentUtils.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/CourseUtils.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/InstructorUtils.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/ModuleUtils.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/StudentUtils.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/util/ValidationHelper.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/Main.java</file>
+            <file>file:/C:/Users/dinag/OneDrive/Desktop/algoritm/lab1Java/src/ua/onlinecourses/model/Mark.java</file>
         </group>
     </open-files>
 </project-private>
